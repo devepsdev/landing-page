@@ -74,7 +74,7 @@ export const dataAboutPage: {
   {
     id: 1,
     tipo: "experiencia",
-    title: "Fundador y desarrollador Full Stack y DevOps",
+    title: "Proyecto propio — Desarrollador Full Stack y DevOps",
     subtitle: "PedidAI · pedidai.es",
     description:
       "Diseño, desarrollo y mantengo en producción una plataforma de compras para bares y restaurantes: API en Spring Boot (Java 25), web en Angular, MySQL, lectura de albaranes con Tesseract y Mistral AI, asistente de pedidos y automatizaciones con n8n. Desplegada en mi propio VPS con nginx, systemd y Docker.",
@@ -227,7 +227,7 @@ export const dataPortfolio = [
       "Compara el mismo producto entre proveedores y guarda el historial de precios.",
       "Pedidos por chat: el asistente los prepara con el proveedor más barato.",
     ],
-    stack: ["Java 25", "Spring Boot 3.5", "Angular 21", "Tailwind 4", "MySQL", "Mistral AI", "n8n", "Docker"],
+    stack: ["Java 25", "Spring Boot 4", "Angular 22", "Tailwind 4", "MySQL", "Mistral AI", "n8n", "Docker"],
     deploy: "VPS propio · nginx y systemd · asistente y n8n en Docker",
     image: "/proyectos/pedidai.jpg",
     urlGithub: "https://github.com/devepsdev/pedidai",
@@ -278,7 +278,7 @@ export const dataPortfolio = [
       "Diagnósticos corregidos por código: 86 de 100 aciertos en la batería publicada.",
       "Ante la inyección de instrucciones en los logs: 0 de 20 veces engañado.",
     ],
-    stack: ["Java 25", "Spring Boot 4", "Angular 21", "MCP", "Mistral AI", "MySQL", "Docker"],
+    stack: ["Java 25", "Spring Boot 4", "Angular 22", "MCP", "Mistral AI", "MySQL", "Docker"],
     deploy: "VPS propio · 3 servicios systemd aislados · nginx",
     image: "/proyectos/triage.jpg",
     urlGithub: "https://github.com/devepsdev/triage",
